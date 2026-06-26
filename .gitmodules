@@ -1,0 +1,12 @@
+[submodule "third_party/Fast-FoundationStereoPose"]
+	path = third_party/Fast-FoundationStereoPose
+	url = git@github.com:xensedyl/Fast-FoundationStereoPose.git
+	branch = main
+[submodule "third_party/FoundationPose"]
+	path = third_party/FoundationPose
+	url = git@github.com:xensedyl/FoundatioPose.git
+	branch = main
+[submodule "third_party/boxer"]
+	path = third_party/boxer
+	url = git@github.com:xensedyl/boxer.git
+	branch = main
